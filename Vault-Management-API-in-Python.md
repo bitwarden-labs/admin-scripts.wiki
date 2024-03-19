@@ -69,4 +69,10 @@ if __name__ == "__main__":
     list_vault_items()
 ```
 
+### Step 5: Execute
 
+Simply execute your python script from the same terminal you exported `BW_SESSION` environment variable:
+
+```python
+$ python3 list_vault_items.py 
+```
