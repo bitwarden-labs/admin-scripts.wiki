@@ -11,7 +11,7 @@ It assumes you have a Bitwarden account and are familiar with basic Python progr
 - An API key from Bitwarden for authenticating API requests.
 - `bw` cli tool is preinstalled on your system.
 
-### Step 1: Install CLI
+## Step 1: Install CLI
 
 1. Download the zipped file from the [Bitwarden download page](https://vault.bitwarden.com/download/?app=cli&platform=linux).
 2. Install unzip with `sudo apt-get install unzip -y`.
@@ -19,7 +19,7 @@ It assumes you have a Bitwarden account and are familiar with basic Python progr
 4. Give the binary executable permissions with `chmod u+x bw`.
 5. Move the executable to a directory in your path with `sudo mv bw /usr/local/bin`.
 
-### Step 2: Login to CLI
+## Step 2: Login to CLI
 
 You'll now need to log in to your Bitwarden account with the command:
 
@@ -35,7 +35,7 @@ Don't forget to export your session before the next step:
 export BW_SESSION="2BroUblBCqw4M5hx1MMG4rZ+zU2/p588AsIanBYbynRCBlGW4111Yl38EQ1TJ3XbckQVWI3pq4dzlCKmOH7VMA=="
 ```
 
-### Step 3: Run `serve` command
+## Step 3: Run `serve` command
 
 The serve command starts a local express web server that can be used to take all actions accessible from the CLI in the form of RESTful API calls from an HTTP interface.
 
@@ -45,7 +45,7 @@ By default, serve will start the web server at port `8087` however you can speci
 bw serve
 ```
 
-### Step 4: Fetch all Vault items
+## Step 4: Fetch all Vault items
 
 Retrieve a list of existing items in your vault. By default, this will return a list of all existing items in your vault.
 
@@ -69,7 +69,7 @@ if __name__ == "__main__":
     list_vault_items()
 ```
 
-### Step 5: Execute
+## Step 5: Execute
 
 Simply execute your python script from the same terminal you exported `BW_SESSION` environment variable:
 
