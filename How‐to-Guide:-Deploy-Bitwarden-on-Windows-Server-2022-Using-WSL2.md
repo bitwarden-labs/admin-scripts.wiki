@@ -1,11 +1,11 @@
 This guide provides step-by-step instructions for deploying Bitwarden on Windows Server 2022 utilizing the Windows Subsystem for Linux (WSL2). This method excludes the use of Docker Desktop, favoring a more integrated and possibly more stable environment directly within Windows.
 
-## Prerequisites
+# Prerequisites
 
 - Windows Server 2022
 - Administrative access
 
-## Steps
+# Steps
 
 ### 1. Enable WSL and Virtual Machine Platform
 ### 2. Prepare Ubuntu Environment
