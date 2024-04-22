@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 This guide details deploying Bitwarden on Windows Server 2022 with Windows Subsystem for Linux 2 (WSL2). It includes provisioning a virtual machine on Azure, setting up WSL2, and installing Docker and Bitwarden.
 
