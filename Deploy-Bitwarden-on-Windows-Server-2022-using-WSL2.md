@@ -6,7 +6,9 @@ This guide details deploying Bitwarden on Windows Server 2022 with Windows Subsy
 
 - Provisioned Windows Server 2022.
 
-# Step 1: Enabling WSL2 and Setting up Ubuntu
+# Steps
+
+## Step 1: Enabling WSL2 and Setting up Ubuntu
 
 First, enable WSL2 and Virtual Machine Platform on Windows Server 2022. Open PowerShell as Administrator and execute:
 
@@ -31,7 +33,7 @@ Installing: Windows Subsystem for Linux
 Windows Subsystem for Linux has been installed.
 ```
 
-# Step 2: Install Ubuntu 22.04 LTS on WSL2.
+## Step 2: Install Ubuntu 22.04 LTS on WSL2.
 
 Still in PowerShell, install Ubuntu:
 
@@ -43,8 +45,7 @@ Upon first launch, set the username as `bitwarden` and choose a strong password:
 
 ![image-2](https://github.com/bitwarden-labs/admin-scripts/assets/21882/34b71e2e-11ce-404f-a823-f96eb3f9a684)
 
-
-# Step 3: Configuring Networking and Firewall
+## Step 3: Configuring Networking and Firewall
 
 Set up networking and firewall configurations to allow traffic to Bitwarden
 
@@ -92,7 +93,7 @@ fe80::10c0:3a2c:c7e:65c8%6 443         172.23.129.99   443
 
 ![image-3](https://github.com/bitwarden-labs/admin-scripts/assets/21882/70ae8177-3c6c-4ed0-994f-525caf28b951)
 
-# Step 4: Installing Docker in Ubuntu on WSL2
+## Step 4: Installing Docker in Ubuntu on WSL2
 
 Add Docker’s official GPG key and set up the repository, then install Docker packages:
 
@@ -128,7 +129,7 @@ Try:
 docker run hello-world
 ```
 
-# Step 5: Installing Bitwarden on WSL2
+## Step 5: Installing Bitwarden on WSL2
 
 This [article](https://bitwarden.com/help/install-on-premise-linux/) will walk you through the procedure to install and deploy Bitwarden to your own Linux server acknowledging the `bitwarden` user has been added to the docker group already:
 
@@ -144,7 +145,7 @@ curl -Lso bitwarden.sh "https://func.bitwarden.com/api/dl/?app=self-host&platfor
 
 Follow the steps on the screen and continue with the [Post-install configuration](https://bitwarden.com/help/install-on-premise-linux/#post-install-configuration).
 
-# Step 6: Migration from Docker Desktop to WSL
+# Migration from Docker Desktop to WSL
 
 Ensure that Bitwarden is installed and operational before proceeding to data migration, also install Bitwarden on WSL as per this guide:
 
