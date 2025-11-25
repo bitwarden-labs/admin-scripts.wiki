@@ -4,7 +4,6 @@ This repository contains Mermaid.js diagrams documenting various Bitwarden scena
 
 ---
 
-## PFI-200: SSO Login Fails with Pending Organization Invitation
 
 ### Problem Summary
 
