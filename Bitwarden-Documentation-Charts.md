@@ -1,6 +1,4 @@
-# Bitwarden Documentation Charts
-
-This repository contains Mermaid.js diagrams documenting various Bitwarden scenarios, workflows, and edge cases for technical reference.
+This page contains Mermaid.js diagrams documenting various Bitwarden scenarios, workflows, and edge cases for technical reference.
 
 ---
 
